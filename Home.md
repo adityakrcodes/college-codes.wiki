@@ -19,8 +19,8 @@ This repository contains all the programming concepts taught in college, organiz
 
 ## Semester 2
 
--   [Object-Oriented Programming](/pages/OOP.md)
--   [Data Structures and Algorithms](/pages/DSA.md)
+-   [Object-Oriented Programming](https://github.com/adityakrcodes/college-codes/wiki/Object-Oriented-Programming)
+-   [Data Structures and Algorithms](https://github.com/adityakrcodes/college-codes/wiki/Data-Structures-and-Algorithm)
 
 ## Semester 3
 
